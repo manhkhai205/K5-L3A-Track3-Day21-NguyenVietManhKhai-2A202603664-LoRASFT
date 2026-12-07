@@ -1,27 +1,15 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: Cá nhân (Nguyễn Viết Mạnh Khải) · Lớp: L3A · Repo: K5-L3A-Track3-Day21-NguyenVietManhKhai-2A202603664-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Nguyễn Viết Mạnh Khải (trưởng nhóm) | 2A202603664 | Thực hiện toàn bộ bài lab (CP1–CP4 + Bonus) | chưa |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## NguyenVietManhKhai-2A202603664
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1 / CP2 / CP3 / CP4 (+ Bonus --no-template-kwargs)
+- Đã làm gì: Thực hiện toàn bộ 4 checkpoint theo đường LogiX mặc định trên Google Colab T4 (mask audit, LoRA SFT trên Qwen/Qwen3-0.6B, so sánh base vs adapted kèm regression check trên contract SQL, export GGUF và đánh giá round-trip). Chạy thêm thí nghiệm bonus `--no-template-kwargs`, viết nhận xét ở `submission/mask_audit.md`, hoàn thiện báo cáo `submission/REPORT.md` và kiểm tra bằng `verify.py`.
+- Đóng góp: 100%
